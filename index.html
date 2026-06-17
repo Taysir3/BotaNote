@@ -382,7 +382,6 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(26,58,42,0.9
       <div class="fg"><label>Email</label><input type="email" id="login-email" placeholder="your@cu.ac.bd"></div>
       <div class="fg"><label>Password</label><input type="password" id="login-pass" placeholder=""></div>
       <button class="auth-submit" onclick="doLogin()">Login to BotNote</button>
-      <p style="text-align:center;font-size:0.7rem;color:var(--tl);font-family:sans-serif;margin-top:0.7rem;">Demo: admin@botany.cu.ac.bd / admin123</p>
     </div>
     <div id="register-form">
       <div class="fg"><label>Full Name</label><input type="text" id="reg-name" placeholder="Your full name"></div>
@@ -624,13 +623,15 @@ const LINKS = {
   'book-2-5': "",    // Book 6: Botany Part II. Fungi
 
   // ── BOT.103: Phycology
-  'topic-3-0': "",   // Topic 1: Introduction & General Characters
-  'topic-3-1': "",   // Topic 2: Classification of Major Classes
-  'topic-3-2': "",   // Topic 3: Study of Important Genera
-  'topic-3-3': "",   // Topic 4: Importance of Algae
-  'topic-3-4': "",   // Topic 5: Origin and Evolutionary Trends
-  'topic-3-5': "",   // Topic 6: Special Types of Algae
-  'topic-3-6': "",   // Topic 7: Algal Flora of Bangladesh
+  'topic-3-0': "https://drive.google.com/file/d/1fVSATdOnuYG05kMgfi2H1qtIQx3lw_1G/view?usp=sharing",   // Topic 1: Introduction & General Characters
+  'topic-3-1': "https://drive.google.com/file/d/16PX-9ay3mO_e0Qoai6zGi76ltHeuGxB0/view?usp=sharing",   // Topic 2: Classification of Major Classes
+  'topic-3-2': "https://drive.google.com/file/d/1fxnqBCqTjA-m3GS2ynBBnR-UgaC9jeYJ/view?usp=sharing",   // Topic 3: Study of Important Genera
+  'topic-3-3': "https://drive.google.com/file/d/1fW-DQUhmZQSIbmaK4rWupME3ULqypKHd/view?usp=sharing",   // Topic 4: Importance of Algae
+  'topic-3-4': "https://drive.google.com/file/d/1fW-DQUhmZQSIbmaK4rWupME3ULqypKHd/view?usp=sharing",   // Topic 5: Origin and Evolutionary Trends
+  'topic-3-5': "https://drive.google.com/drive/u/1/folders/1BhBjRCZ48jv-uJrWx2DoZY9Ui-EzJjEH",   // Topic 6: Special Types of Algae
+  'topic-3-6': "https://drive.google.com/file/d/1amG7mzz1FcNQWgSuJFMOEVPa-tcKnJbu/view?usp=sharing",   // Topic 7: Algal Flora of Bangladesh
+  'topic-3-7': "https://drive.google.com/file/d/1W_RoTfZSKSXasCcWDCoXB906Hc8ORwpS/view?usp=sharing",
+  'topic-3-8': "https://drive.google.com/file/d/1Kmue0URaixU7zqa-ZmYuJRPT6XTN1Oih/view?usp=sharing",
   'book-3-0': "",    // Book 1: Introduction to the Algae
   'book-3-1': "",    // Book 2: Phycology
   'book-3-2': "",    // Book 3: A Text Book of Algae
@@ -638,11 +639,12 @@ const LINKS = {
   'book-3-4': "",    // Book 5: Botany for Degree Students  Algae
 
   // ── BOT.104: Bryology
-  'topic-4-0': "",   // Topic 1: Introduction
-  'topic-4-1': "",   // Topic 2: Classification
-  'topic-4-2': "",   // Topic 3: Major Orders
-  'topic-4-3': "",   // Topic 4: Study of Important Genera
-  'topic-4-4': "",   // Topic 5: Bryophytes of Bangladesh
+  'topic-4-0': "https://drive.google.com/file/d/1QtcXByK4eBNpSH5KetzK38Y-AIF4q2hz/view?usp=sharing",   // Topic 1: Introduction
+  'topic-4-1': "https://drive.google.com/file/d/1nGOngqizKEVbOiBABgRAVesu0gP8PaZZ/view?usp=sharing",   // Topic 2: Classification
+  'topic-4-2': "https://drive.google.com/file/d/1nGOngqizKEVbOiBABgRAVesu0gP8PaZZ/view?usp=sharing",   // Topic 3: Major Orders
+  'topic-4-3': "https://drive.google.com/file/d/1Yv7BDG9ICg7W3UeWwV8INWH-kFU-7dpa/view?usp=sharing",   // Topic 4: Study of Important Genera
+  'topic-4-4': "https://drive.google.com/file/d/1nGOngqizKEVbOiBABgRAVesu0gP8PaZZ/view?usp=sharing",   // Topic 5: Bryophytes of Bangladesh
+  'topic-4-5': "https://drive.google.com/file/d/1z3sPrSHa36ieAyRCfgV1ZaK9_WvZnaW8/view?usp=sharing",   // All differences
   'book-4-0': "",    // Book 1: Bryophyta and Pteridophyta
   'book-4-1': "",    // Book 2: Higher Cryptogams
   'book-4-2': "",    // Book 3: An Introduction to Bryophyte
@@ -701,14 +703,14 @@ const LINKS = {
   // ──────────────────────────────────────────────────────────────────────
 
   // ── BOT.201: Gymnosperms and Palaeobotany
-  'topic-101-0': "",   // Topic 1: Introduction to Gymnosperms
+  'topic-101-0': "https://drive.google.com/file/d/1JB1RJlthR4gvVlfH6nbIAcsbdEN1N6t1/view?usp=sharing",   // Topic 1: Introduction to Gymnosperms
   'topic-101-1': "",   // Topic 2: Classification of Gymnosperms
-  'topic-101-2': "",   // Topic 3: Detailed Study of Genera
+  'topic-101-2': "https://drive.google.com/file/d/1CAe9PJJO2lD-n6stZuIJA0ECPNgKHeZI/view?usp=sharing",   // Topic 3: Detailed Study of Genera
   'topic-101-3': "",   // Topic 4: Economic Importance of Gymnosperms
-  'topic-101-4': "",   // Topic 5: Introduction to Palaeobotany
+  'topic-101-4': "https://drive.google.com/file/d/1CAe9PJJO2lD-n6stZuIJA0ECPNgKHeZI/view?usp=sharing",   // Topic 5: Introduction to Palaeobotany
   'topic-101-5': "",   // Topic 6: Types of Plant Fossils
   'topic-101-6': "",   // Topic 7: Evolution through Fossil Record
-  'topic-101-7': "",   // Topic 8: Palaeobotany of Bangladesh
+  'topic-101-7': "https://drive.google.com/file/d/1ALvrspTKWKpj-Aj0FquTqjpQ2kaT6alg/view?usp=sharing",   // Topic 8: Palaeobotany of Bangladesh
   'book-101-0': "",    // Book 1: Gymnosperms
   'book-101-1': "",    // Book 2: Gymnosperms
   'book-101-2': "",    // Book 3: Palaeobotany
@@ -1214,31 +1216,31 @@ const S = {
     {id:8,title:'BOT.201 — Gymnosperms & Palaeobotany',course:'BOT.201',group:2,uploader:'Admin',courseId:101},
     {id:9,title:'BOT.202 — Biodiversity',course:'BOT.202',group:2,uploader:'Admin',courseId:102},
     {id:10,title:'BOT.203 — Plant Anatomy',course:'BOT.203',group:2,uploader:'Admin',courseId:103},
-    {id:11,title:'BOT.204 — Plant Morphology & Systematics',course:'BOT.204',group:2,uploader:'Admin',courseId:104},
-    {id:12,title:'BOT.205 — Embryology & Palynology',course:'BOT.205',group:2,uploader:'Admin',courseId:105},
+    {id:11,title:'BOT.204 — Embryology & Palynology',course:'BOT.204',group:2,uploader:'Admin',courseId:104},
+    {id:12,title:'BOT.205 — Cytology and Cytogenetic',course:'BOT.205',group:2,uploader:'Admin',courseId:105},
     {id:23,title:'BOT.206 — Horticulture & Hill Cultivation',course:'BOT.206',group:2,uploader:'Admin',courseId:106},
-    {id:24,title:'BOT.207 — Plant Taxonomy (Related)',course:'BOT.207',group:2,uploader:'Admin',courseId:107},
-    {id:25,title:'BOT.208 — Bio-physical Chemistry',course:'BOT.208',group:2,uploader:'Admin',courseId:108},
-    {id:26,title:'BOT.209 — Genetics',course:'BOT.209',group:2,uploader:'Admin',courseId:109},
+    {id:24,title:'BOT.207 — Pharmacognosy',course:'BOT.207',group:2,uploader:'Admin',courseId:107},
+    {id:25,title:'BOT.208 — Biostatistics',course:'BOT.208',group:2,uploader:'Admin',courseId:108},
+    {id:26,title:'BOT.209 — Bio-physical Chemistry',course:'BOT.209',group:2,uploader:'Admin',courseId:109},
     // 3rd Year
-    {id:13,title:'BOT.301 — Plant Taxonomy',course:'BOT.301',group:3,uploader:'Admin',courseId:201},
-    {id:14,title:'BOT.302 — Limnology',course:'BOT.302',group:3,uploader:'Admin',courseId:202},
-    {id:15,title:'BOT.303 — Plant Ecology',course:'BOT.303',group:3,uploader:'Admin',courseId:203},
-    {id:16,title:'BOT.304 — Plant Physiology',course:'BOT.304',group:3,uploader:'Admin',courseId:204},
-    {id:17,title:'BOT.305 — Plant Pathology',course:'BOT.305',group:3,uploader:'Admin',courseId:205},
-    {id:27,title:'BOT.306 — Cytology & Genetics',course:'BOT.306',group:3,uploader:'Admin',courseId:206},
-    {id:28,title:'BOT.307 — Pharmacognosy & Medicinal Botany',course:'BOT.307',group:3,uploader:'Admin',courseId:207},
-    {id:29,title:'BOT.308 — Plant Tissue Culture',course:'BOT.308',group:3,uploader:'Admin',courseId:208},
-    // 4th Year
-    {id:18,title:'BOT.401 — Phytogeography & Plant Conservation Biology',course:'BOT.401',group:4,uploader:'Admin',courseId:301},
-    {id:19,title:'BOT.402 — Ethnobotany & Economic Botany',course:'BOT.402',group:4,uploader:'Admin',courseId:302},
-    {id:20,title:'BOT.403 — Plant PhysiologyII',course:'BOT.403',group:4,uploader:'Admin',courseId:303},
-    {id:21,title:'BOT.404 — Plant Breeding',course:'BOT.404',group:4,uploader:'Admin',courseId:304},
-    {id:22,title:'BOT.405 — Plant & Environmental Microbiology',course:'BOT.405',group:4,uploader:'Admin',courseId:305},
-    {id:30,title:'BOT.406 — Origin & Evolution of Life',course:'BOT.406',group:4,uploader:'Admin',courseId:306},
-    {id:31,title:'BOT.407 — Plant Stress Physiology',course:'BOT.407',group:4,uploader:'Admin',courseId:307},
-    {id:32,title:'BOT.408 — Biotechnology & Genetic Engineering',course:'BOT.408',group:4,uploader:'Admin',courseId:308},
-    {id:33,title:'BOT.409 — Molecular Biology',course:'BOT.409',group:4,uploader:'Admin',courseId:309},
+    // {id:13,title:'BOT.301 — Plant Taxonomy',course:'BOT.301',group:3,uploader:'Admin',courseId:201},
+    // {id:14,title:'BOT.302 — Limnology',course:'BOT.302',group:3,uploader:'Admin',courseId:202},
+    // {id:15,title:'BOT.303 — Plant Ecology',course:'BOT.303',group:3,uploader:'Admin',courseId:203},
+    // {id:16,title:'BOT.304 — Plant Physiology',course:'BOT.304',group:3,uploader:'Admin',courseId:204},
+    // {id:17,title:'BOT.305 — Plant Pathology',course:'BOT.305',group:3,uploader:'Admin',courseId:205},
+    // {id:27,title:'BOT.306 — Cytology & Genetics',course:'BOT.306',group:3,uploader:'Admin',courseId:206},
+    // {id:28,title:'BOT.307 — Pharmacognosy & Medicinal Botany',course:'BOT.307',group:3,uploader:'Admin',courseId:207},
+    // {id:29,title:'BOT.308 — Plant Tissue Culture',course:'BOT.308',group:3,uploader:'Admin',courseId:208},
+    // // 4th Year
+    // {id:18,title:'BOT.401 — Phytogeography & Plant Conservation Biology',course:'BOT.401',group:4,uploader:'Admin',courseId:301},
+    // {id:19,title:'BOT.402 — Ethnobotany & Economic Botany',course:'BOT.402',group:4,uploader:'Admin',courseId:302},
+    // {id:20,title:'BOT.403 — Plant PhysiologyII',course:'BOT.403',group:4,uploader:'Admin',courseId:303},
+    // {id:21,title:'BOT.404 — Plant Breeding',course:'BOT.404',group:4,uploader:'Admin',courseId:304},
+    // {id:22,title:'BOT.405 — Plant & Environmental Microbiology',course:'BOT.405',group:4,uploader:'Admin',courseId:305},
+    // {id:30,title:'BOT.406 — Origin & Evolution of Life',course:'BOT.406',group:4,uploader:'Admin',courseId:306},
+    // {id:31,title:'BOT.407 — Plant Stress Physiology',course:'BOT.407',group:4,uploader:'Admin',courseId:307},
+    // {id:32,title:'BOT.408 — Biotechnology & Genetic Engineering',course:'BOT.408',group:4,uploader:'Admin',courseId:308},
+    // {id:33,title:'BOT.409 — Molecular Biology',course:'BOT.409',group:4,uploader:'Admin',courseId:309},
   ]
 };
 
@@ -1295,6 +1297,8 @@ const COURSES = {
       {t:'Origin and Evolutionary Trends',d:'Origin and evolutionary trends in algae.',l:3},
       {t:'Special Types of Algae',d:'Soil algae, parasitic algae, pathogenic algae, colourless algae, toxic algae, fossil algae and bioluminescence. Extra cellular products of algae.',l:1},
       {t:'Algal Flora of Bangladesh',d:"Algal flora of Saint Martin's Island and Sundarbans and their ecology.",l:1},
+      {t:'All Differences',d:"All Differences in Phyco.",l:1},
+      {t:'All Short Notes',d:"All Short notes in Phyco.",l:1}
     ],
     books:[
       {t:'Introduction to the Algae',a:'Bold HC and Wynne MJ, 1978. Prentice-Hall Inc.',c:'#2d6b45'},
@@ -1310,6 +1314,7 @@ const COURSES = {
       {t:'Major Orders',d:'Distribution, general characters and reproduction of order Marchantiales, Jungermaniales, Anthocerotales, Sphagnales and Polytrichales.',l:6},
       {t:'Study of Important Genera',d:'Distribution, habit, habitat, external and internal features, asexual and sexual reproduction, development of antheridia and archegonia of: Riccia, Marchantia, Pellia, Porella, Anthoceros, Sphagnum, Funaria and Polytrichum.',l:8},
       {t:'Bryophytes of Bangladesh',d:'Common bryophytes of Bangladesh and their occurrence, ecology, systematic position and importance.',l:3},
+      {t:'All differences in Bryophyta',d:'Differences!.',l:3}
     ],
     books:[
       {t:'Bryophyta and Pteridophyta',a:'Chauhan DKS, 1967. Shashidhar Prakashan, India.',c:'#2d6b45'},
@@ -1430,25 +1435,35 @@ const COURSES = {
       {t:'Plant Anatomy (6th edn.)',a:'Pandey SN, 2003. S. Chand & Co., New Delhi.',c:'#2d4a6b'},
       {t:'A Text Book of Plant Anatomy (Vol.6)',a:'Yasinfor P, 1993. S. Chand & Co., New Delhi.',c:'#5a2d6b'},
     ]},
-  104:{code:'BOT.204',title:'Plant Morphology and Systematics',lectures:30,marks:50,duration:'3 hours',group:'2nd Year — Major Theory',
+  104:{code:'BOT.204',title:'Embryology & Palynology',lectures:30,marks:75,duration:'3 hours',group:'2nd Year — Major Theory',
     topics:[
-      {t:'Introduction to Plant Morphology',d:'Definition, scope, importance. Morphological terms  vegetative and reproductive parts. Root systems: types, modifications, functions.',l:3},
-      {t:'Stem and Leaf Morphology',d:'Stem: types, modifications (underground, sub-aerial, aerial). Leaf: types, parts, phyllotaxy, duration, vernation, leaf modifications, heterophylly.',l:5},
-      {t:'Flower Morphology',d:'Parts of a flower, symmetry, sexuality. Calyx, corolla, androecium, gynoecium. Placentation types. Floral formula and floral diagram.',l:6},
-      {t:'Fruit and Seed',d:'Development and classification of fruit (true, false, aggregate, multiple). Classification of seeds, germination types, seed dispersal mechanisms.',l:4},
-      {t:'Introduction to Plant Systematics',d:'History, scope, tools and methods of plant systematics. Species concept. Nomenclature: ICBN rules, author citation, herbarium.',l:4},
-      {t:'Classification Systems',d:'Artificial, natural and phylogenetic systems. Bentham and Hooker, Engler and Prantl, Hutchinson and Cronquist classification systems.',l:4},
-      {t:'Study of Families',d:'Morphological description, economic importance and floral formula of families: Magnoliaceae, Ranunculaceae, Rosaceae, Leguminosae, Euphorbiaceae, Solanaceae, Compositae, Liliaceae, Gramineae.',l:7},
-      {t:'Taxonomic Keys',d:'Types of keys: dichotomous, bracketed. Construction and use of taxonomic identification keys.',l:3},
+      {t:'Introduction:',d:'Historical accounts of embryology of Angiosperms.',l:3},
+      {t:'Concept and morphology of flowers',d:'floral complexity and sexuality in flowers.',l:5},
+      {t:'Microsporangium',d:'Structure and development, microsporogenesis, microgametogenesis and development of male gametes.',l:6},
+      {t:'Megasporangium',d:'Structure and development, megasporogenesis, megagametogenesis, types of embryo sac and their development.',l:4},
+      {t:'Pollination',d:'Pollination agencies and pollinators.',l:4},
+      {t:'Fertilization',d:'Process of syngamy and triple fusion.',l:4},
+      {t:'Embryo',d:'Types and their development.',l:7},
+      {t:'Polyembryony',d:'Types, causes, significance.',l:3},
+      {t:'Endosperm',d:'Type and development, ruminate endosperm.',l:3},
+      {t:'Seed',d:'Formation, type, structure and dissemination.',l:3},
+      {t:'Introduction to Palynology',d:'Historical review, fundamentals, branches, scope and application.',l:3},
+      {t:'Palynomorphs & taxonomy',d:'Pollen wall- its development, characters, morphology (primary, secondary and tertiary), NPC- System, sporoderm stratification and characters, evolution of pollen and spores, palynotaxonomical aspects; pollen flora.',l:3},
+      {t:'Mellisopalynology',d:'Bee and forage plants, pollen load and pollen in honey, bee flora calendar, management, and its importance, marker pollen, quality and toxicity of honey.',l:3},
+      {t:'Aeropalynology',d:'Principles, pollen productivity, buoyancy, frequency, dissemination, distribution and dispersion principles, as pollutants, scope and importance.',l:3},
+      {t:'Palaeopalynology',d:'Principles, microfossil, reconstruction of vegetation, relation with archeology and palaeobotany, calculation and presentation of vegetational succession, tracing of plants in geological era, scope and importance.',l:3},
+      {t:'Pharmacopalynology',d:'Pollen in nutrition and health, allergy and in forensic medicine, purity detection of plant related drugs, scope of the subject.',l:3},
+      {t:'Biogenic palynology',d:'Pollen as biological materials, relation to agriculture, horticulture and plant improvement.',l:3}
     ],
     books:[
-      {t:'Plant Systematics',a:'Judd WS, Campbell CS, Kellog EA, Stevens PF and Donoghue MJ, 2002. Sinauer Associates, USA.',c:'#2d6b45'},
-      {t:'An Introduction to Taxonomy of Angiosperms',a:'Benson L, 1962. Appleton, New York.',c:'#4a6b2d'},
-      {t:'Plant Taxonomy',a:'Cronquist A, 1968. Nelson, London.',c:'#6b4a2d'},
-      {t:'Flowering Plants Taxonomy',a:'Subramanyam K, 1962. New Central Book Agency, Calcutta.',c:'#2d4a6b'},
-      {t:'A Text Book of Systematic Botany',a:'Sudhi J, 1981. Vikas Pub. House, New Delhi.',c:'#5a2d6b'},
+      {t:'The Embryology of Angiosperms',a:'Bhojwani SS and Bhatnagar SP 2000. Vikas Pub. House, New Delhi.',c:'#2d6b45'},
+      {t:'An Introduction to Pollen Analysis',a:'Erdtman G 1954. Chronica Botanica co., New Delhi, India.',c:'#4a6b2d'},
+      {t:'An Introduction to Embryology of Angiosperm.',a:'Maheshwari P 1986. Tata McGraw Hill Book Co., New York.',c:'#6b4a2d'},
+      {t:'Essentials of Palynology',a:'Nair PK. Asia Publishing House. New Delhi, India.',c:'#2d4a6b'},
+      {t:'Adhunik Vrubiggan and Paragayan.',a:'Pasha MK. 2014. Bangladesh Book Bank, Dhaka.',c:'#5a2d6b'},
+      {t:'Palynology – A treatise.',a:'Saxena MR 1993. Oxford and IBH Pub., New Delhi.',c:'#5a2d6b'},
     ]},
-  105:{code:'BOT.205',title:'Embryology and Palynology',lectures:30,marks:50,duration:'3 hours',group:'2nd Year — Major Theory',
+  105:{code:'BOT.205',title:'Cytology and Cytogenetics',lectures:30,marks:75,duration:'3 hours',group:'2nd Year — Major Theory',
     topics:[
       {t:'Introduction to Embryology',d:'History and scope of embryology. Development of anther and pollen grain. Microsporogenesis and male gametophyte development.',l:4},
       {t:'Male Gametophyte',d:'Development of male gametophyte. Structure and types of pollen grains. Viability of pollen. Pollen storage and pollen germination.',l:4},
@@ -1489,7 +1504,7 @@ const COURSES = {
       {t:'Horticulture: Principles and Practices',a:'Acquaah G, 2002. Prentice Hall, New Jersey.',c:'#5a2d6b'},
       {t:'New Agriculture for Bangladesh',a:'Hamid MA, 1991. Dhaka University Press.',c:'#6b2d4a'},
     ]},
-  107:{code:'BOT.207',title:'Plant Taxonomy (Related)',lectures:40,marks:75,duration:'4 hours',group:'2nd Year — Related Theory',
+  107:{code:'BOT.207',title:'Pharmacognosy',lectures:40,marks:50,duration:'4 hours',group:'2nd Year — Related Theory',
     topics:[
       {t:'Introduction and History',d:'Definition, aims, scope of taxonomy. History and development of plant taxonomy. Relationship of taxonomy with other branches of botany.',l:3},
       {t:'Taxonomic Concepts',d:'Species concept: morphological, biological, phylogenetic, ecological species concepts. Infra-specific taxa: variety, subspecies, forma, cultivar.',l:3},
@@ -1509,7 +1524,7 @@ const COURSES = {
       {t:'Introduction to Plant Taxonomy',a:'Lawrence GHM, 1951. Macmillan, New York.',c:'#5a2d6b'},
       {t:'Flora of Bangladesh',a:'Khan MS and Huq AM (eds). BARC and BNH, Dhaka.',c:'#6b2d4a'},
     ]},
-  108:{code:'BOT.208',title:'Bio-physical Chemistry',lectures:50,marks:75,duration:'4 hours',group:'2nd Year — Related Theory',
+  108:{code:'BOT.208',title:'Bio-Statistics',lectures:50,marks:75,duration:'4 hours',group:'2nd Year — Related Theory',
     topics:[
       {t:'Solutions and Colligative Properties',d:'Solutions: types, concentration units, molarity, molality, normality. Colligative properties: vapour pressure lowering, boiling point elevation, freezing point depression, osmotic pressure. Van\'t Hoff factor.',l:4},
       {t:'Thermodynamics',d:'Laws of thermodynamics. Enthalpy, entropy, free energy. Gibbs free energy and its relation to equilibrium. Spontaneity of reactions. Applications in biological systems.',l:5},
@@ -1530,7 +1545,7 @@ const COURSES = {
       {t:'Principles of Biochemistry',a:'Lehninger AL, Nelson DL and Cox MM, 2005. Freeman, New York.',c:'#2d4a6b'},
       {t:'Biophysical Chemistry',a:'Cantor CR and Schimmel PR, 1980. Freeman, San Francisco.',c:'#5a2d6b'},
     ]},
-  109:{code:'BOT.209',title:'Genetics',lectures:40,marks:75,duration:'4 hours',group:'2nd Year — Related Theory',
+  109:{code:'BOT.209',title:'Bio-Physical Chemistry',lectures:40,marks:50,duration:'4 hours',group:'2nd Year — Related Theory',
     topics:[
       {t:'Introduction to Genetics',d:'Definition, history, scope and importance. Mendelism: Mendel\'s laws  Law of Segregation, Law of Independent Assortment. Monohybrid and dihybrid crosses. Test cross, back cross. Deviations from Mendelian ratios.',l:5},
       {t:'Extensions of Mendelian Genetics',d:'Incomplete dominance and co-dominance. Multiple allelism: ABO blood groups. Epistasis types and ratios. Pleiotropy. Penetrance and expressivity.',l:4},
@@ -2415,7 +2430,7 @@ GRADING: A+=80%+/4.00, A=75-80%/3.75, A-=70-75%/3.50, B+=65-70%/3.25, B=60-65%/3
 
 1ST YEAR: BOT.101 Microbiology (50m), BOT.102 Mycology & Lichenology (75m), BOT.103 Phycology (75m), BOT.104 Bryology (50m), BOT.105 Pteridology (50m), BOT.106 Agronomy (75m), BOT.107 Soil Science (50m), BOT.108 Zoology (75m), BOT.109 Computer Science (50m). Practicals: BOT.110-113. Sessional BOT.114, Viva BOT.115.
 
-2ND YEAR: BOT.201 Gymnosperms & Palaeobotany (50m), BOT.202 Biodiversity (50m), BOT.203 Plant Anatomy (50m), BOT.204 Plant Morphology & Systematics (50m), BOT.205 Embryology & Palynology (50m). Related: BOT.206 Horticulture & Hill Cultivation (50m), BOT.207 Plant Taxonomy (45m), BOT.208 Bio-physical Chemistry (75m). Practicals: BOT.210, BOT.211. Total 2nd year: 950 marks, 38 credits.
+2ND YEAR: BOT.201 Gymnosperms & Palaeobotany (50m), BOT.202 Biodiversity (50m), BOT.203 Plant Anatomy (50m), BOT.204 Plant Embryology & Palynology (75m), BOT.205 Cytology and Cytogenetics (75m). Related: BOT.206 Horticulture & Hill Cultivation (50m), BOT.207 Pharmacognosy (50m), BOT.208 Bio-Statistics (50m), BOT.209 Bio-physical Chemistry (50m). Practicals: BOT.210, BOT.211. Total 2nd year: 950 marks, 38 credits.
 
 3RD YEAR: BOT.301 Plant Taxonomy (75m), BOT.302 Limnology (75m), BOT.303 Plant Ecology (75m), BOT.304 Plant Physiology (75m), BOT.305 Plant Pathology (75m), BOT.306 Cytology & Genetics (75m), BOT.307 Pharmacognosy & Medicinal Botany (50m), BOT.308 Plant Tissue Culture (50m). Practicals: BOT.309-312. Total 3rd year: 1000 marks, 40 credits.
 
