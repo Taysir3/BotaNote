@@ -145,8 +145,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(26,58,42,0.9
 .teachers-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:1.2rem;}
 .teacher-card{background:white;border-radius:16px;border:1px solid var(--cd);overflow:hidden;transition:all 0.2s;position:relative;}
 .teacher-card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(45,90,61,0.12);}
-.teacher-photo{width:100%;height:160px;object-fit:cover;background:linear-gradient(135deg,var(--gd),var(--gm));display:flex;align-items:center;justify-content:center;font-size:3.5rem;}
-.teacher-photo img{width:100%;height:100%;object-fit:cover;}
+.teacher-photo{width:100%;height:210px;object-fit:cover;background:linear-gradient(135deg,var(--gd),var(--gm));display:flex;align-items:center;justify-content:center;font-size:3.5rem;}
+.teacher-photo img{width:100%;height:100%;object-fit:cover;object-position:top center;}
 .teacher-info{padding:1rem;}
 .teacher-name{font-size:0.95rem;color:var(--gd);font-weight:bold;margin-bottom:0.2rem;}
 .teacher-title{font-size:0.75rem;color:var(--gl);font-family:sans-serif;margin-bottom:0.4rem;}
@@ -1559,12 +1559,342 @@ const LINKS = {
   'note-32': "https://drive.google.com/drive/folders/1bIksj_gGfuMF1DDeNwpG9jBIPooUlqnG?usp=sharing",  // BOT.408 Molecular Biology
   'note-33': "https://drive.google.com/drive/folders/1LNxRyUOgrHz6yqpSIb-QEwEXDfXxK8Ku?usp=sharing",  // BOT.409 Biotechnology & Genetic Engineering
 };
-let TEACHERS = [];
-let nextTeacherId = 1;
-let TEACHER_PHOTOS = {};
+let TEACHERS = [
+  {
+    "id": 1,
+    "name": "Dr. Md. Mahbubur Rahman",
+    "designation": "Professor",
+    "specialization": "Department of Botany, University of Chittagong",
+    "education": "",
+    "email": "",
+    "phone": "",
+    "papers": [
+      {
+        "title": "Official CU Faculty Profile",
+        "url": "https://cu.ac.bd/public_profile/index.php?ein=3515"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Dr. Mohammad Harun-ur-Rashid",
+    "designation": "Professor",
+    "specialization": "Department of Botany, University of Chittagong",
+    "education": "",
+    "email": "",
+    "phone": "",
+    "papers": [
+      {
+        "title": "Official CU Faculty Profile",
+        "url": "https://cu.ac.bd/public_profile/index.php?ein=4159"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Dr. Shaikh Bokhtear Uddin",
+    "designation": "Chairman & Professor",
+    "specialization": "Ethnobotany, Pharmacognosy, Phytochemistry, Anti-cancer & Anti-microbial Activity, Plant Taxonomy, Biodiversity & Conservation",
+    "education": "PhD in Plant and Soil Science, University of Aberdeen, UK",
+    "email": "bokhtear@cu.ac.bd",
+    "phone": "",
+    "papers": [
+      {
+        "title": "Official CU Profile (90 Publications)",
+        "url": "https://cu.ac.bd/public_profile/index.php?ein=4156"
+      },
+      {
+        "title": "Medicinal Plants Database of Bangladesh (MPBD)",
+        "url": "http://www.mpbd.cu.ac.bd/"
+      },
+      {
+        "title": "Ethnobotanical Database of Bangladesh (EBBD)",
+        "url": "http://www.ebbd.cu.ac.bd/"
+      },
+      {
+        "title": "Phytochemical & Neuropharmacological Assessment of Portulaca oleracea L.",
+        "url": "https://doi.org/10.1016/B978-0-443-15383-9.00001-9"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Dr. Mohammad Musharof Hossain",
+    "designation": "Professor",
+    "specialization": "Plant Biotechnology, Genetic Engineering, Mycology (Orchid Propagation, Orchid Mycorrhizal Fungi, Virus Indexing, Transgenics)",
+    "education": "Ph.D. in Biotechnology, Panjab University & IHBT (CSIR), India",
+    "email": "musharof20@cu.ac.bd",
+    "phone": "+8801712-684778",
+    "papers": [
+      {
+        "title": "Official CU Profile (26 Publications)",
+        "url": "https://cu.ac.bd/public_profile/index.php?ein=4155"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Dr. Kazi Mohammad Mesbaul Alam",
+    "designation": "Professor",
+    "specialization": "Department of Botany, University of Chittagong",
+    "education": "",
+    "email": "",
+    "phone": "+8801711078651",
+    "papers": [
+      {
+        "title": "Official CU Faculty Profile",
+        "url": "https://cu.ac.bd/public_profile/index.php?ein=4346"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Dr. Animesh Biswas",
+    "designation": "Professor",
+    "specialization": "Plant Tissue Culture, Plant Cytogenetics, Plant Breeding",
+    "education": "Ph.D. in Biotechnology, University of Rajshahi",
+    "email": "",
+    "phone": "01717736051",
+    "papers": [
+      {
+        "title": "Official CU Faculty Profile",
+        "url": "https://cu.ac.bd/public_profile/index.php?ein=4954"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Dr. Mohammed Sala Uddin",
+    "designation": "Professor",
+    "specialization": "Plant Ecology, Phytochemistry, Plant Secondary Metabolites, Conservation Biology, Biotechnology",
+    "education": "Ph.D. in Botany, University of Chittagong; M.Sc. Biotechnology, SAU New Delhi",
+    "email": "salauddin_bot@cu.ac.bd, salauddincu@gmail.com",
+    "phone": "+8801716682220",
+    "papers": [
+      {
+        "title": "Official CU Profile (21 Publications)",
+        "url": "https://cu.ac.bd/public_profile/index.php?ein=4344"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Dr. Pervin Akter",
+    "designation": "Professor",
+    "specialization": "Allelopathy, Biotic and Abiotic Stress, Biostimulants, Sustainable Agriculture",
+    "education": "PhD in Agricultural Sciences, University of Goettingen, Germany",
+    "email": "pervinakter@cu.ac.bd",
+    "phone": "+880-31-2606001-9 (Ext. 4306)",
+    "papers": [
+      {
+        "title": "Official CU Faculty Profile",
+        "url": "https://cu.ac.bd/public_profile/index.php?ein=4626"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Dr. Mohammad Omar Faruque",
+    "designation": "Professor",
+    "specialization": "Ethnobotany, Pharmacognosy, Cancer Biology, Phytochemistry, Anticancer-Antimicrobial Activity, Plant Taxonomy, Biodiversity & Conservation",
+    "education": "PhD, Huazhong Agricultural University, Wuhan, China",
+    "email": "omf@cu.ac.bd",
+    "phone": "+8801818397345",
+    "papers": [
+      {
+        "title": "Official CU Profile (35 Publications)",
+        "url": "https://cu.ac.bd/public_profile/index.php?ein=4955"
+      },
+      {
+        "title": "Screening of Anti-inflammatory Components from Solanum lyratum",
+        "url": "https://doi.org/10.1080/14786419.2026.2613340"
+      },
+      {
+        "title": "Biological Efficacy & Chemical Composition of Brownlowia elata Leaves",
+        "url": "https://doi.org/10.1016/j.focha.2025.101160"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Mr. Abdul Quiyum Chowdhury",
+    "designation": "Associate Professor",
+    "specialization": "Department of Botany, University of Chittagong",
+    "education": "",
+    "email": "",
+    "phone": "",
+    "papers": [
+      {
+        "title": "Official CU Faculty Profile",
+        "url": "https://cu.ac.bd/public_profile/index.php?ein=3172"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Mr. Mohammed Mozammel Hoque",
+    "designation": "Associate Professor",
+    "specialization": "Orchid Biology, Phytochemistry, Plant Molecular Biology, Plant Biotechnology, Genetic Engineering, Mycology",
+    "education": "M.Phil. in Genetic Engineering & Biotechnology, University of Chittagong",
+    "email": "mmhoquebot@cu.ac.bd, mmhoquecu@yahoo.com",
+    "phone": "01819100484",
+    "papers": [
+      {
+        "title": "Official CU Profile (26 Publications)",
+        "url": "https://cu.ac.bd/public_profile/index.php?ein=5454"
+      },
+      {
+        "title": "Phytochemical Analysis & Bioactivity of Eria tomentosa",
+        "url": "https://www.researchgate.net/publication/338961475_Phytochemical_Analysis_Antioxidant_and_Anti-inflammatory_Activity_of_Eria_tomentosa_Koen_Hook_f"
+      },
+      {
+        "title": "Addition to the Orchid Flora of Rangamati Hill District, Bangladesh",
+        "url": "https://orchidsocietyindia.org/wp-content/uploads/2025/03/ADDITIONS-TO-THE-ORCHID-FLORA.pdf"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Dr. Tapash Kumar Bhowmik",
+    "designation": "Associate Professor",
+    "specialization": "Plant Tissue Culture, Plant Conservation & Cryopreservation, Genetic Transformation, Phytochemistry, Secondary Metabolite Production, Bio-activity Screening, Industrial Microbial Products",
+    "education": "Ph.D. in Botany (Plant Tissue Culture & Biotechnology), University of Chittagong",
+    "email": "tapash_bot@cu.ac.bd, tapashptc@gmail.com",
+    "phone": "+8801612-548124",
+    "papers": [
+      {
+        "title": "Official CU Profile (101 Publications)",
+        "url": "https://cu.ac.bd/public_profile/index.php?ein=5456"
+      },
+      {
+        "title": "In Vitro Propagation Protocol for Aerides odoratum Lour.",
+        "url": "https://www.researchgate.net/publication/414462535_Development_of_an_efficient_in_vitro_propagation_protocol_for_Aerides_odoratum_lour_Seed_germination_micropropagation_rooting_and_acclimatization_of_an_indigenous_medicinal_orchid_of_Bangladesh"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Minhajur Rahman",
+    "designation": "Associate Professor",
+    "specialization": "Natural Product Chemistry, Pharmacognosy, Functional & Medicinal Food, In Silico & Phytopharmacology, Medicinal Plants, Seaweeds, Orchids & Honey",
+    "education": "M.Phil. & M.S. in Botany, University of Chittagong",
+    "email": "minhaj_bot@cu.ac.bd",
+    "phone": "+8801819624004",
+    "papers": [
+      {
+        "title": "Official CU Profile (24 Publications)",
+        "url": "https://cu.ac.bd/public_profile/index.php?ein=5453"
+      },
+      {
+        "title": "Phytochemical Analysis of Eria tomentosa (Springer)",
+        "url": "https://link.springer.com/chapter/10.1007/978-981-32-9456-1_21"
+      },
+      {
+        "title": "Phytochemical Profile & Bioactivity in Dendrobium lindleyi",
+        "url": "https://www.hindawi.com/journals/scientifica/2023/9999640/"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Mrs. Sweety Majumder",
+    "designation": "Assistant Professor",
+    "specialization": "Department of Botany, University of Chittagong",
+    "education": "",
+    "email": "",
+    "phone": "",
+    "papers": [
+      {
+        "title": "Official CU Faculty Profile",
+        "url": "https://cu.ac.bd/public_profile/index.php?ein=5455"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Mr. Md. Abul Kashem",
+    "designation": "Assistant Professor",
+    "specialization": "Plant Tissue Culture, Biotechnology, Plant Breeding, Phytochemistry, Bioactivity Screening",
+    "education": "M.S. (Thesis) in Botany, University of Chittagong",
+    "email": "kashem.bot@cu.ac.bd, kashembtri@gmail.com",
+    "phone": "+8801818603829",
+    "papers": [
+      {
+        "title": "Official CU Profile (10 Publications)",
+        "url": "https://cu.ac.bd/public_profile/index.php?ein=5649"
+      },
+      {
+        "title": "Phytochemistry of Medicinal Orchids: Bangladesh Perspective",
+        "url": "https://www.academia.edu/84445464/Phytochemistry_of_Medicinal_Orchids_Bangladesh_Perspective"
+      },
+      {
+        "title": "Direct Organogenesis Protocol for Centrosema pubescens Benth",
+        "url": "https://doi.org/10.3329/ptcb.v36i1.91164"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Farhana Rumzum Bhuiyan",
+    "designation": "Associate Professor",
+    "specialization": "Plant Molecular Biology, Omics (Genomics, Transcriptomics, Proteomics, Metabolomics), Green Nanotechnology",
+    "education": "M.Sc. Molecular Biology, KU Leuven, Belgium",
+    "email": "farhana.bot@cu.ac.bd",
+    "phone": "+8801816515140",
+    "papers": [
+      {
+        "title": "Official CU Profile (11 Publications)",
+        "url": "https://cu.ac.bd/public_profile/index.php?ein=5647"
+      },
+      {
+        "title": "Ophiorrhiza mungos-Mediated Silver Nanoparticles (ACS Omega)",
+        "url": "https://doi.org/10.1021/acsomega.3c05992"
+      },
+      {
+        "title": "Biosynthesis of Silver Nanoparticles Using Ophiorrhiza Species",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2405844023032796"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Ishrath Jahan",
+    "designation": "Assistant Professor",
+    "specialization": "Biodiversity Conservation & Management, Bioinformatics, Biogeography, Taxonomy, Plant Ecology, Plant Phylogenetics",
+    "education": "PhD Researcher, University of Edinburgh, UK; M.S. Botany, CU",
+    "email": "ishrath.bot@cu.ac.bd",
+    "phone": "",
+    "papers": [
+      {
+        "title": "Official CU Faculty Profile",
+        "url": "https://cu.ac.bd/public_profile/index.php?ein=5648"
+      }
+    ]
+  }
+];
+let nextTeacherId = 18;
+let TEACHER_PHOTOS = {
+  "1": "https://cu.ac.bd/assets/image/faculty_staff_users/749_TKZBRGYCI6.jpg",
+  "2": "https://cu.ac.bd/assets/image/faculty_staff_users/751_K8F4CJ39UV.jpg",
+  "3": "https://cu.ac.bd/assets/image/faculty_staff_users/752_8GNHYPXT3P.jpg",
+  "4": "https://cu.ac.bd/assets/image/faculty_staff_users/753_ER0UBBT8LS.jpg",
+  "5": "https://cu.ac.bd/assets/image/faculty_staff_users/755_FMP56Y746M.jpg",
+  "6": "https://cu.ac.bd/assets/image/faculty_staff_users/757_E45ET7C5DF.jpg",
+  "7": "https://cu.ac.bd/assets/image/faculty_staff_users/756_19NEBX840S.jpg",
+  "8": "https://cu.ac.bd/assets/image/faculty_staff_users/758_GVQOM3LI3B.jpg",
+  "9": "https://cu.ac.bd/assets/image/faculty_staff_users/759_H99GF5UPGX.jpg",
+  "10": "https://cu.ac.bd/assets/image/faculty_staff_users/754_9J6AZ0QW14.jpg",
+  "11": "https://cu.ac.bd/assets/image/faculty_staff_users/760_LDP3Z648NP.jpg",
+  "12": "https://cu.ac.bd/assets/image/faculty_staff_users/762_F82VRUX8YK.jpg",
+  "13": "https://cu.ac.bd/assets/image/faculty_staff_users/763_TRN2GYMV05.jpg",
+  "14": "https://cu.ac.bd/assets/image/faculty_staff_users/761_T8CACDTQNL.jpg",
+  "15": "https://cu.ac.bd/assets/image/faculty_staff_users/764_ULRKQTUIZU.jpg",
+  "16": "https://cu.ac.bd/assets/image/faculty_staff_users/765_3R1J7CBRYD.jpg",
+  "17": "https://cu.ac.bd/assets/image/faculty_staff_users/766_MCTJGR7FY1.jpg"
+};
 
 let OFFICE_INFO = {
-  head:'', headEmail:'', phone:'', fax:'', email:'botany@cu.ac.bd',
+  head:'Prof. Dr. Shaikh Bokhtear Uddin (Chairman)', headEmail:'bokhtear@cu.ac.bd', phone:'', fax:'', email:'botany@cu.ac.bd',
   address:'Department of Botany, Faculty of Biological Sciences\nUniversity of Chittagong, Chittagong-4331, Bangladesh',
   hours:'Saturday–Wednesday 9:00 AM – 5:00 PM', notes:''
 };
@@ -1573,7 +1903,7 @@ let ABOUT_INFO = {
   history:'The Department of Botany under the Faculty of Biological Sciences, University of Chittagong offers a 4-year integrated Bachelor of Science (Honours) in Botany — B. Sc. (Hons) in Botany (Sessions 2021–2022 and 2022–2023) comprising 4,000 marks and 160 credits (2,700 Major, 700 Related, 400 Sessional, and 200 Viva-voce) plus a compulsory non-credit English Language Course (BOT.001, 100 marks).',
   vision:'Creative endeavor for reaching a global height in quality higher education in principles and practices of Botany.',
   mission:'Gathering and imparting knowledge and world class education based on productive research, teaching and training on various aspects of Botany with adequate motivating and innovative initiatives to serve the nation and the mankind.',
-  facultyCount:'25', studentCount:'400', year:'1966',
+  facultyCount:'17', studentCount:'400', year:'1966',
   achievements:'Numerous national and international research publications, biodiversity surveys of Bangladesh, contributions to national herbarium.'
 };
 
@@ -2949,7 +3279,7 @@ function renderTeachersPage(){
   grid.innerHTML=TEACHERS.map(t=>{
     const photo=TEACHER_PHOTOS[t.id];
     const photoEl=photo
-      ?`<div class="teacher-photo"><img src="${photo}" alt="${t.name}"></div>`
+      ?`<div class="teacher-photo"><img src="${photo}" alt="${t.name}" onerror="this.parentElement.innerHTML='👤'"></div>`
       :`<div class="teacher-photo" style="display:flex;align-items:center;justify-content:center;font-size:3.5rem;">👤</div>`;
     const papers=t.papers&&t.papers.filter(p=>p.title).map(p=>
       `<div class="paper-link" onclick="${p.url?`openLink('${p.url}')`:`toast('No link for this paper')`}">📄 ${p.title}</div>`
@@ -2960,7 +3290,7 @@ function renderTeachersPage(){
       <div class="teacher-info">
         <div class="teacher-name">${t.name}</div>
         <div class="teacher-title">${t.designation}</div>
-        <div class="teacher-dept">${t.specialization}${t.email?`<br>📧 ${t.email}`:''}</div>
+        <div class="teacher-dept">${t.specialization}${t.education?`<br>🎓 ${t.education}`:''}${t.email?`<br>📧 ${t.email}`:''}${t.phone?`<br>📞 ${t.phone}`:''}</div>
         ${papers?`<div class="teacher-papers">${papers}</div>`:''}
       </div>
     </div>`;
